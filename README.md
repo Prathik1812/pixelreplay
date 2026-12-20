@@ -22,7 +22,7 @@ Optional features: Fill (flood fill) tool and Export PNG are included.
 
 ![Fill tool and PNG export](screenshots/4-fill-and-export.png)
 
-Live site: _add link after deploying_
+Live site: https://pixelreplay-one.vercel.app/
 
 ## Data structures
 - `grid`: 256 entries, a hex color or `null`.
